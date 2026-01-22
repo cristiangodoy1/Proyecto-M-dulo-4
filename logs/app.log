@@ -1,0 +1,6 @@
+2026-01-22 14:50:21,296 - INFO - Cliente agregado: 11111111
+2026-01-22 14:50:21,297 - INFO - Cliente agregado: 22222222
+2026-01-22 14:50:21,297 - ERROR - Error al agregar cliente: Ya existe un cliente con el DNI 11111111
+2026-01-22 14:50:21,297 - ERROR - Error al agregar cliente: El email no tiene un formato válido.
+2026-01-22 14:50:21,298 - INFO - Exportación a CSV exitosa: data/test_export.csv
+2026-01-22 14:50:21,300 - INFO - Reporte TXT generado: data/test_reporte.txt

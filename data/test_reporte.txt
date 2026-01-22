@@ -1,0 +1,5 @@
+Reporte de Clientes
+===================
+
+[Regular] DNI: 11111111, Nombre: Juan Perez, Email: juan@mail.com - Descuento: 10.0%
+[Premium] DNI: 22222222, Nombre: Maria Gomez, Email: maria@mail.com - Gestor: Carlos

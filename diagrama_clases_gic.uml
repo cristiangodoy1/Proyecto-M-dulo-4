@@ -1,0 +1,60 @@
+@startuml
+
+class Cliente {
+    - _dni: str
+    - _nombre: str
+    - _apellido: str
+    - _direccion: str
+    - _telefono: str
+    - _email: str
+    + __init__(dni, nombre, apellido, direccion, telefono, email)
+    + dni(): str
+    + nombre(): str
+    + apellido(): str
+    + direccion(): str
+    + telefono(): str
+    + email(): str
+    + mostrar_info(): str
+    + __str__(): str
+}
+
+class ClienteRegular {
+    - descuento: float
+    + __init__(..., descuento)
+    + mostrar_info(): str
+    + beneficio_exclusivo(): str
+}
+
+class ClientePremium {
+    - gestor_personal: str
+    + __init__(..., gestor_personal)
+    + mostrar_info(): str
+    + beneficio_exclusivo(): str
+}
+
+class ClienteCorporativo {
+    - empresa: str
+    + __init__(..., empresa)
+    + mostrar_info(): str
+    + beneficio_exclusivo(): str
+}
+
+class GestorClientes {
+    - clientes: List[Cliente]
+    + __init__()
+    + agregar_cliente(cliente: Cliente): void
+    + eliminar_cliente(dni: str): void
+    + buscar_cliente(dni: str): Cliente
+    + listar_clientes(): void
+    + exportar_csv(archivo: str): void
+    + importar_csv(archivo: str): void
+    + generar_reporte_txt(archivo: str): void
+    + validaciones...
+}
+
+Cliente <|-- ClienteRegular
+Cliente <|-- ClientePremium
+Cliente <|-- ClienteCorporativo
+GestorClientes o-- Cliente
+
+@enduml
